@@ -16,4 +16,4 @@ concurrency:
   cancel-in-progress: true
 jobs:
   verify:
-    uses: allurx/allurx-build/.github/workflows/maven-ci.yml@f3cd85d5d435fb3093ad3c027f6788923aa802e7 # workflows-v2.0.0
+    uses: allurx/allurx-build/.github/workflows/maven-ci.yml@4e386b3c7e735b26c70f3e5044647d80a3ea1faf # workflows-v2.3.1

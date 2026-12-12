@@ -134,7 +134,7 @@ Blur 使用 [annotation-parser](https://github.com/allurx/annotation-parser) 解
 
 # 构建
 
-使用 JDK 25 或更高版本及 Maven 3.9.x，在仓库根目录执行：
+使用 JDK 25 或更高版本及 Maven 3.10.3，在仓库根目录执行：
 
 ```sh
 mvn -B -ntp clean verify

@@ -134,7 +134,7 @@ the [blur-spring-boot](https://github.com/allurx/blur-spring-boot) library can b
 
 # Build
 
-Use JDK 25 or later and Maven 3.9.x. From the repository root, run:
+Use JDK 25 or later and Maven 3.10.3. From the repository root, run:
 
 ```sh
 mvn -B -ntp clean verify
