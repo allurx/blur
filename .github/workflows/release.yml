@@ -31,7 +31,7 @@ jobs:
         permissions:
             contents: write
             actions: read
-        uses: allurx/allurx-build/.github/workflows/maven-central-publish.yml@e8af419cc31780e403856e40f099c03207cf6af2 # workflows-v2.2.0
+        uses: allurx/allurx-build/.github/workflows/maven-central-publish.yml@4e386b3c7e735b26c70f3e5044647d80a3ea1faf # workflows-v2.3.1
         secrets: inherit
         with:
             tag: ${{ inputs.tag || github.ref_name }}
